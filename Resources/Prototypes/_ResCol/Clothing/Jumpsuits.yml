@@ -1,0 +1,10 @@
+- type: entity
+  parent: ClothingUniformBase
+  id: ResColClothingUniformJumpsuitUpravCol
+  name: костюм Управляющего Колонии
+  description: Приличная рубашка и штаны, схожие с капитанскими, которые подчёркивают статус и должность человека.
+  components:
+  - type: Sprite
+    sprite: _ResCol/Clothing/UprKolJumpsuit.rsi
+  - type: Clothing
+    sprite: _ResCol/Clothing/UprKolJumpsuit.rsi

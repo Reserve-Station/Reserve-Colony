@@ -1,0 +1,9 @@
+- type: department
+  id: ColGoverment
+  name: Правительство
+  description: department-Command-description
+  color: "#334E6D"
+  roles:
+  - ResColUpravCol
+  primary: false
+  weight: 100
