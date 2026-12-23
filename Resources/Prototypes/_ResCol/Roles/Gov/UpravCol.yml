@@ -1,0 +1,62 @@
+- type: job
+  id: ResColUpravCol
+  name: Управляющий Колонии
+  description: job-description-captain
+  playTimeTracker: JobUpravCol
+  requirements:
+    - !type:DepartmentTimeRequirement
+      department: Engineering
+      time: 4h
+    - !type:DepartmentTimeRequirement
+      department: Medical
+      time: 4h
+    - !type:DepartmentTimeRequirement
+      department: Science
+      time: 4h
+    - !type:DepartmentTimeRequirement
+      department: Security
+      time: 6h 
+    - !type:DepartmentTimeRequirement
+      department: Command
+      time: 2h 
+  guides: # goobstation
+  - Command
+  - Succession
+  - StandardProceduresSOP
+  - CaptainSOP
+  weight: 20
+  startingGear: UpravColGear
+  icon: "JobIconCaptain"
+  joinNotifyCrew: true
+  supervisors: job-supervisors-centcom
+  canBeAntag: false
+  accessGroups:
+  - AllAccess
+  special:
+  - !type:AddImplantSpecial
+    implants: [ MindShieldImplant ]
+  - !type:AddComponentSpecial
+    components:
+      - type: CommandStaff
+
+- type: startingGear
+  id: UpravColGear
+  equipment:
+    shoes: ClothingShoesBootsLaceup
+    jumpsuit: ResColClothingUniformJumpsuitUpravCol
+    eyes: ClothingEyesGlassesCommand
+    id: CaptainPDA
+    ears: ClothingHeadsetCommand
+    back: ClothingBackpackSatchelLeather
+  storage:
+    back:
+    - Flash
+    - TelescopicBaton # Goobstation
+    - BoxFolderYellowThreePapers
+
+- type: chameleonOutfit
+  id: UpravColChameleonOutfit
+  job: ResColUpravCol
+  hasMindShield: true
+  equipment:
+    head: ClothingHeadHatBowlerHat

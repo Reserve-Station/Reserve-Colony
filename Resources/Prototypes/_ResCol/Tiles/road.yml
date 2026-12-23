@@ -1,0 +1,365 @@
+# Road tiles for _ResCol
+# Textures: /Textures/_ResCol/Tiles/Road/
+
+- type: tile
+  id: FloorResColRoadBottom
+  parent: BaseStationTile
+  name: tiles-rescol-road-bottom
+  sprite: /Textures/_ResCol/Tiles/Road/roadbottom.png
+  baseTurf: Plating
+  isSubfloor: false
+  weather: true
+  footstepSounds:
+    collection: FootstepFloor
+
+- type: tile
+  id: FloorResColRoadTop
+  parent: BaseStationTile
+  name: tiles-rescol-road-top
+  sprite: /Textures/_ResCol/Tiles/Road/roadtop.png
+  baseTurf: Plating
+  isSubfloor: false
+  weather: true
+  footstepSounds:
+    collection: FootstepFloor
+
+- type: tile
+  id: FloorResColRoadLeft
+  parent: BaseStationTile
+  name: tiles-rescol-road-left
+  sprite: /Textures/_ResCol/Tiles/Road/roadleft.png
+  baseTurf: Plating
+  isSubfloor: false
+  weather: true
+  footstepSounds:
+    collection: FootstepFloor
+
+- type: tile
+  id: FloorResColRoadRight
+  parent: BaseStationTile
+  name: tiles-rescol-road-right
+  sprite: /Textures/_ResCol/Tiles/Road/roadright.png
+  baseTurf: Plating
+  isSubfloor: false
+  weather: true
+  footstepSounds:
+    collection: FootstepFloor
+
+- type: tile
+  id: FloorResColRoadInnerMiddle
+  parent: BaseStationTile
+  name: tiles-rescol-road-inner-middle
+  sprite: /Textures/_ResCol/Tiles/Road/roadinnermiddle.png
+  baseTurf: Plating
+  isSubfloor: false
+  weather: true
+  footstepSounds:
+    collection: FootstepFloor
+
+- type: tile
+  id: FloorResColRoadInnerMiddleWithTop
+  parent: BaseStationTile
+  name: tiles-rescol-road-inner-middle-with-top
+  sprite: /Textures/_ResCol/Tiles/Road/roadinnermiddlewithtop.png
+  baseTurf: Plating
+  isSubfloor: false
+  weather: true
+  footstepSounds:
+    collection: FootstepFloor
+
+- type: tile
+  id: FloorResColRoadCorner1
+  parent: BaseStationTile
+  name: tiles-rescol-road-corner-1
+  sprite: /Textures/_ResCol/Tiles/Road/roadcorner1.png
+  baseTurf: Plating
+  isSubfloor: false
+  weather: true
+  footstepSounds:
+    collection: FootstepFloor
+
+- type: tile
+  id: FloorResColRoadCorner2
+  parent: BaseStationTile
+  name: tiles-rescol-road-corner-2
+  sprite: /Textures/_ResCol/Tiles/Road/roadcorner2.png
+  baseTurf: Plating
+  isSubfloor: false
+  weather: true
+  footstepSounds:
+    collection: FootstepFloor
+
+- type: tile
+  id: FloorResColRoadCorner3
+  parent: BaseStationTile
+  name: tiles-rescol-road-corner-3
+  sprite: /Textures/_ResCol/Tiles/Road/roadcorner3.png
+  baseTurf: Plating
+  isSubfloor: false
+  weather: true
+  footstepSounds:
+    collection: FootstepFloor
+
+- type: tile
+  id: FloorResColRoadCorner4
+  parent: BaseStationTile
+  name: tiles-rescol-road-corner-4
+  sprite: /Textures/_ResCol/Tiles/Road/roadcorner4.png
+  baseTurf: Plating
+  isSubfloor: false
+  weather: true
+  footstepSounds:
+    collection: FootstepFloor
+
+- type: tile
+  id: FloorResColRoadInnerTurn1
+  parent: BaseStationTile
+  name: tiles-rescol-road-inner-turn-1
+  sprite: /Textures/_ResCol/Tiles/Road/roadinnerturn1.png
+  baseTurf: Plating
+  isSubfloor: false
+  weather: true
+  footstepSounds:
+    collection: FootstepFloor
+
+- type: tile
+  id: FloorResColRoadInnerTurn2
+  parent: BaseStationTile
+  name: tiles-rescol-road-inner-turn-2
+  sprite: /Textures/_ResCol/Tiles/Road/roadinnerturn2.png
+  baseTurf: Plating
+  isSubfloor: false
+  weather: true
+  footstepSounds:
+    collection: FootstepFloor
+
+- type: tile
+  id: FloorResColRoadInnerTurn3
+  parent: BaseStationTile
+  name: tiles-rescol-road-inner-turn-3
+  sprite: /Textures/_ResCol/Tiles/Road/roadinnerturn3.png
+  baseTurf: Plating
+  isSubfloor: false
+  weather: true
+  footstepSounds:
+    collection: FootstepFloor
+
+- type: tile
+  id: FloorResColRoadInnerTurn4
+  parent: BaseStationTile
+  name: tiles-rescol-road-inner-turn-4
+  sprite: /Textures/_ResCol/Tiles/Road/roadinnerturn4.png
+  baseTurf: Plating
+  isSubfloor: false
+  weather: true
+  footstepSounds:
+    collection: FootstepFloor
+
+- type: tile
+  id: FloorResColRoadOuterCorner1
+  parent: BaseStationTile
+  name: tiles-rescol-road-outer-corner-1
+  sprite: /Textures/_ResCol/Tiles/Road/roadoutercorner1.png
+  baseTurf: Plating
+  isSubfloor: false
+  weather: true
+  footstepSounds:
+    collection: FootstepFloor
+
+- type: tile
+  id: FloorResColRoadOuterCorner2
+  parent: BaseStationTile
+  name: tiles-rescol-road-outer-corner-2
+  sprite: /Textures/_ResCol/Tiles/Road/roadoutercorner2.png
+  baseTurf: Plating
+  isSubfloor: false
+  weather: true
+  footstepSounds:
+    collection: FootstepFloor
+
+- type: tile
+  id: FloorResColRoadOuterCorner3
+  parent: BaseStationTile
+  name: tiles-rescol-road-outer-corner-3
+  sprite: /Textures/_ResCol/Tiles/Road/roadoutercorner3.png
+  baseTurf: Plating
+  isSubfloor: false
+  weather: true
+  footstepSounds:
+    collection: FootstepFloor
+
+- type: tile
+  id: FloorResColRoadOuterCorner4
+  parent: BaseStationTile
+  name: tiles-rescol-road-outer-corner-4
+  sprite: /Textures/_ResCol/Tiles/Road/roadoutercorner4.png
+  baseTurf: Plating
+  isSubfloor: false
+  weather: true
+  footstepSounds:
+    collection: FootstepFloor
+
+- type: tile
+  id: FloorResColRoadOuterMiddle
+  parent: BaseStationTile
+  name: tiles-rescol-road-outer-middle
+  sprite: /Textures/_ResCol/Tiles/Road/roadoutermiddle.png
+  baseTurf: Plating
+  isSubfloor: false
+  weather: true
+  footstepSounds:
+    collection: FootstepFloor
+
+- type: tile
+  id: FloorResColRoadOuterTurnE
+  parent: BaseStationTile
+  name: tiles-rescol-road-outer-turn-e
+  sprite: /Textures/_ResCol/Tiles/Road/roadouterturne.png
+  baseTurf: Plating
+  isSubfloor: false
+  weather: true
+  footstepSounds:
+    collection: FootstepFloor
+
+- type: tile
+  id: FloorResColRoadOuterTurnN
+  parent: BaseStationTile
+  name: tiles-rescol-road-outer-turn-n
+  sprite: /Textures/_ResCol/Tiles/Road/roadouterturnn.png
+  baseTurf: Plating
+  isSubfloor: false
+  weather: true
+  footstepSounds:
+    collection: FootstepFloor
+
+- type: tile
+  id: FloorResColRoadOuterTurnS
+  parent: BaseStationTile
+  name: tiles-rescol-road-outer-turn-s
+  sprite: /Textures/_ResCol/Tiles/Road/roadouterturns.png
+  baseTurf: Plating
+  isSubfloor: false
+  weather: true
+  footstepSounds:
+    collection: FootstepFloor
+
+- type: tile
+  id: FloorResColRoadOuterTurnW
+  parent: BaseStationTile
+  name: tiles-rescol-road-outer-turn-w
+  sprite: /Textures/_ResCol/Tiles/Road/roadouterturnw.png
+  baseTurf: Plating
+  isSubfloor: false
+  weather: true
+  footstepSounds:
+    collection: FootstepFloor
+
+- type: tile
+  id: FloorResColRoadOuterTurnStop
+  parent: BaseStationTile
+  name: tiles-rescol-road-outer-turn-stop
+  sprite: /Textures/_ResCol/Tiles/Road/roadouterturnstop.png
+  baseTurf: Plating
+  isSubfloor: false
+  weather: true
+  footstepSounds:
+    collection: FootstepFloor
+
+- type: tile
+  id: FloorResColRoadOuterTurnWTop
+  parent: BaseStationTile
+  name: tiles-rescol-road-outer-turn-w-top
+  sprite: /Textures/_ResCol/Tiles/Road/roadouterturnwtop.png
+  baseTurf: Plating
+  isSubfloor: false
+  weather: true
+  footstepSounds:
+    collection: FootstepFloor
+
+- type: tile
+  id: FloorResColRoadTinyCornerHorizontal1
+  parent: BaseStationTile
+  name: tiles-rescol-road-tiny-corner-horizontal-1
+  sprite: /Textures/_ResCol/Tiles/Road/roadtinycornerhorizontal1.png
+  baseTurf: Plating
+  isSubfloor: false
+  weather: true
+  footstepSounds:
+    collection: FootstepFloor
+
+- type: tile
+  id: FloorResColRoadTinyCornerHorizontal2
+  parent: BaseStationTile
+  name: tiles-rescol-road-tiny-corner-horizontal-2
+  sprite: /Textures/_ResCol/Tiles/Road/roadtinycornerhorizontal2.png
+  baseTurf: Plating
+  isSubfloor: false
+  weather: true
+  footstepSounds:
+    collection: FootstepFloor
+
+- type: tile
+  id: FloorResColRoadTinyCornerHorizontal3
+  parent: BaseStationTile
+  name: tiles-rescol-road-tiny-corner-horizontal-3
+  sprite: /Textures/_ResCol/Tiles/Road/roadtinycornerhorizontal3.png
+  baseTurf: Plating
+  isSubfloor: false
+  weather: true
+  footstepSounds:
+    collection: FootstepFloor
+
+- type: tile
+  id: FloorResColRoadTinyCornerHorizontal4
+  parent: BaseStationTile
+  name: tiles-rescol-road-tiny-corner-horizontal-4
+  sprite: /Textures/_ResCol/Tiles/Road/roadtinycornerhorizontal4.png
+  baseTurf: Plating
+  isSubfloor: false
+  weather: true
+  footstepSounds:
+    collection: FootstepFloor
+
+- type: tile
+  id: FloorResColRoadTinyCornerVertical1
+  parent: BaseStationTile
+  name: tiles-rescol-road-tiny-corner-vertical-1
+  sprite: /Textures/_ResCol/Tiles/Road/roadtinycornervertical1.png
+  baseTurf: Plating
+  isSubfloor: false
+  weather: true
+  footstepSounds:
+    collection: FootstepFloor
+
+- type: tile
+  id: FloorResColRoadTinyCornerVertical2
+  parent: BaseStationTile
+  name: tiles-rescol-road-tiny-corner-vertical-2
+  sprite: /Textures/_ResCol/Tiles/Road/roadtinycornervertical2.png
+  baseTurf: Plating
+  isSubfloor: false
+  weather: true
+  footstepSounds:
+    collection: FootstepFloor
+
+- type: tile
+  id: FloorResColRoadTinyCornerVertical3
+  parent: BaseStationTile
+  name: tiles-rescol-road-tiny-corner-vertical-3
+  sprite: /Textures/_ResCol/Tiles/Road/roadtinycornervertical3.png
+  baseTurf: Plating
+  isSubfloor: false
+  weather: true
+  footstepSounds:
+    collection: FootstepFloor
+
+- type: tile
+  id: FloorResColRoadTinyCornerVertical4
+  parent: BaseStationTile
+  name: tiles-rescol-road-tiny-corner-vertical-4
+  sprite: /Textures/_ResCol/Tiles/Road/roadtinycornervertical4.png
+  baseTurf: Plating
+  isSubfloor: false
+  weather: true
+  footstepSounds:
+    collection: FootstepFloor
